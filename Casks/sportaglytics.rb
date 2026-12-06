@@ -1,9 +1,9 @@
 cask "sportaglytics" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.20.1"
-  sha256 arm: "9af132579e74832427197ac713a274514a52dec48f4c6d3468693a37b96380bb",
-         intel: "8756f866adc76f993b019f35a6cf155d20f85328e73267708d82f0654f62f801"
+  version "0.21.0"
+  sha256 arm: "e92233eaead984caed67403a2995c1a407b455440200fb7b7c2e31c72551f147",
+         intel: "5d91d095dbdd42aa9ce0d98fd1db0e2855a61be9492f16985f8f892cff5c943d"
 
   url "https://github.com/Kou-ISK/sportaglytics/releases/download/v#{version}/SporTagLytics-#{version}-#{arch}.dmg",
       verified: "github.com/Kou-ISK/sportaglytics/"
